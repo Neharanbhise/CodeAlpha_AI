@@ -1,0 +1,7 @@
+[
+  {"question": "Hi", "answer": "Hello! How can I help you?"},
+  {"question": "What is your name?", "answer": "I am FAQ Chatbot made by Neha."},
+  {"question": "What are college timings?", "answer": "College timings are 8 AM to 1 PM."},
+  {"question": "How to check result?", "answer": "You can check result on university website using your seat number."},
+  {"question": "Bye", "answer": "Bye! Have a nice day."}
+]
